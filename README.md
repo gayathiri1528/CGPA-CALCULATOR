@@ -1,4 +1,4 @@
-# CodeAlpha C++ Project: CGPA Calculator
+#CGPA Calculator
 
 ## Project overview
 A console-based C++ application that calculates the GPA for each semester and the cumulative CGPA across multiple semesters. It uses course grade points and credit hours, and displays a course-wise academic report.
@@ -58,7 +58,7 @@ Then:
 
 ## Project structure
 ```text
-CodeAlpha_CGPA_Calculator/
+CGPA_Calculator/
 ├── main.cpp
 └── README.md
 ```
